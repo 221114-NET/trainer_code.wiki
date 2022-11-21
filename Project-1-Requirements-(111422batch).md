@@ -62,3 +62,11 @@
 
 # Testing
 * You must create at least 10 passing unit tests.
+
+# OPTIONAL Stretch Goals
+* Change Roles Feature 
+  * Managers can change other users’ roles 
+  * Employee to Manager or back to Employee 
+* Upload Receipts Feature 
+  * Employees can add profile images or receipts to their reimbursement requests 
+  * Upload and store images (in SQL or blob storage) 
