@@ -41,7 +41,7 @@
 ***
 
 # Functional Requirements
-* The main goal is to build the application into a working API that satisfies all the core functionality required. 
+## The main goal is to build the application into a working API that satisfies all the core functionality required. 
 ## Core Minimum Viable Product (MVP) User Stories
 * As an Employee or Manager, I can register with a unique email and password combination.
 * As an Employee or Manager, I can log into the application with a unique email and password combination.
