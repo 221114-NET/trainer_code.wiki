@@ -5,7 +5,7 @@
 * Employee expense reimbursement software allows you to input expenses for approval through one application. 
 * You are building an API (Application Programming Interface) for employees to submit reimbursement requests and managers to approve or deny the submitted requests. 
 * Your presentation on **December 9th** will involve you demonstrating how to query your API using HTTP queries through either Swagger or Postman.
-* The entire project is mapped over 3 weeks.
+* The entire project is mapped over 3 weeks. DUE December 9th, 2022.
 
 ***
 
