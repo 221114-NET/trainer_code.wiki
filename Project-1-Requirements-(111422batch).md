@@ -1,5 +1,5 @@
 
-# Overview – ERS Project Requirements v3 
+# Overview – ERS Project Requirements 
 
 * This project is an expense reimbursement system, designed to allow each associate to demonstrate their understanding of the fundamentals of software development. 
 * Employee expense reimbursement software allows you to input expenses for approval through one application. 
