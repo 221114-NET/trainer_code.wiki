@@ -16,6 +16,7 @@
 2. Understand the use-cases (below) of the ERS system.
     Functionality requirements.
 ![Screenshot_20221121_045521](https://user-images.githubusercontent.com/59934835/203179683-36d3fd82-ce14-4050-8266-e32f61c5c7d4.png)
+3. Create a User Interaction Diagram, Architecture Diagram, and ERD Diagram.
 
 ***
 
