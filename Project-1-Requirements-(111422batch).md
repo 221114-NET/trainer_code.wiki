@@ -15,7 +15,7 @@
     Use the naming convention **_FnameLnameRevatureProject1_**
 2. Understand the use-cases (below) of the ERS system.
     Functionality requirements.
-https://user-images.githubusercontent.com/59934835/203174470-3f9d8953-a8cc-46d2-8e55-913c4a698ae3.png
+![Screenshot_20221121_045521](https://user-images.githubusercontent.com/59934835/203179683-36d3fd82-ce14-4050-8266-e32f61c5c7d4.png)
 
 ***
 
