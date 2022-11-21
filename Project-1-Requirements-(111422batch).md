@@ -21,13 +21,13 @@ https://user-images.githubusercontent.com/59934835/203174470-3f9d8953-a8cc-46d2-
 
 # Checklist for Feature Development: 
 ### Developing features should follow a generalized process: 
-* Understand what this feature is meant to do.
-* Outline a plan to implement this feature's functionality.
-* Start by writing a test method for the method. 
-* Complete the development of this feature.
-* Verify that the test passes.
-* Validate the required functionality works.
-* Commit and push the code to a GitHub repository.
+1. Understand what this feature is meant to do.
+2. Outline a plan to implement this feature's functionality.
+3. Start by writing a test method for the method. 
+4. Complete the development of this feature.
+5. Verify that the test passes.
+6. Validate the required functionality works.
+7. Commit and push the code to a GitHub repository.
 
 ***
 
