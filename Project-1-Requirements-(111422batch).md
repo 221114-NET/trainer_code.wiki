@@ -50,14 +50,14 @@
 * * Registration requires at least an email and password.
 * * https://drive.google.com/drive/folders/1xcT_tf9ZunLrJ8jGtwemT5JhRZlpbo56?usp=sharing
 * As an employee, I can submit a new reimbursement ticket with a type (travel, food, car rental, etc), a dollar amount, a description, and a default status of "Pending"
-* * https://drive.google.com/drive/folders/1nYBaFxs5tkwMHO0lvW7pceTuw0wfBgqH?usp=sharing
+  * https://drive.google.com/drive/folders/1nYBaFxs5tkwMHO0lvW7pceTuw0wfBgqH?usp=sharing
 * As a manager, I can "approve" or "reject" tickets submitted by employees  
-* * Tickets cannot change status after processing
+  * Tickets cannot change status after processing
 * As a manager, I can access a queue of pending tickets that only managers can see.
-* * Tickets should be removed from the queue once approved/denied by a manager.
+  * Tickets should be removed from the queue once approved/denied by a manager.
 * As an Employee, I can view all my own previous reimbursement ticket submissions.
-* * Employees should be able to filter the list by status (pending, approved, or denied).
-* * The ticket list must display the reimburseent details.
+  * Employees should be able to filter the list by status (pending, approved, or denied).
+  * The ticket list must display the reimburseent details.
 * As an employee, I can edit my user account information.
 
 # Testing
