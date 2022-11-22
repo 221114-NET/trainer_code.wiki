@@ -44,8 +44,8 @@
 ## The main goal is to build the application into a working API that satisfies all the core functionality required. 
 ## Core Minimum Viable Product (MVP) User Stories
 * As an Employee or Manager, I can register with a unique email and password combination.
-* As an Employee or Manager, I can log into the application with a unique email and password combination.
   * You must ensure the email is not already registered.
+* As an Employee or Manager, I can log into the application with a unique email and password combination.
   * New Accounts default to an employee role.
   * Registration requires at least an email and password.
   * https://drive.google.com/drive/folders/1xcT_tf9ZunLrJ8jGtwemT5JhRZlpbo56?usp=sharing
