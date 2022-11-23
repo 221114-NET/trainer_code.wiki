@@ -60,8 +60,9 @@
   * The ticket list must display the reimburseent details.
 * As an employee, I can edit my user account information.
 
-# Testing
+# Testing & Logging
 * You must create at least 10 passing unit tests.
+* You must implement logging through a manually implemented logging class.
 
 # OPTIONAL Stretch Goals
 * Change Roles Feature 
