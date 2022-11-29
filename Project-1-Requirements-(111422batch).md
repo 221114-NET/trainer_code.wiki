@@ -1,5 +1,5 @@
 
-# Overview – ERS Project Requirements 
+# Overview – Employee Reimbursement Service Project Requirements 
 
 * This project is an expense reimbursement system, designed to allow each associate to demonstrate their understanding of the fundamentals of software development. 
 * Employee expense reimbursement software allows you to input expenses for approval through one application. 
@@ -64,10 +64,13 @@
 * You must create at least 10 passing unit tests.
 * You must implement logging through a manually implemented logging class.
 
-# OPTIONAL Stretch Goals
+# OPTIONAL Stretch Goals for extra credit on the next weekly Quiz
+* Implement a "Front-End" Console application to make the queries in an appropriate order.
+* Display information to the console derived from the return of the query to the API.
+* Make the FE interactive so that the user can input the data (registration, user login, manager login, choose a request to reject/approve).
 * Change Roles Feature 
-  * Managers can change other users’ roles 
-  * Employee to Manager or back to Employee 
+  * Managers can change other users’ roles.
+  * Employee to Manager or back to Employee. 
 * Upload Receipts Feature 
-  * Employees can add profile images or receipts to their reimbursement requests 
-  * Upload and store images (in SQL or blob storage) 
+  * Employees can add profile images or receipts to their reimbursement requests.
+  * Upload and store images (in SQL or blob storage).
